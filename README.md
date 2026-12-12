@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="100%" alt="Abid - QA Tester | Modern Engineer" src="https://github.com/user-attachments/assets/37440bc9-992f-4a4c-b158-aaa742171b08" />
+<img width="2000" height="1414" alt="Blue and Gold Classy Appreciation Certificate (2)" src="https://github.com/user-attachments/assets/6032ea6f-e7ce-45f6-a199-3ae745040c27" />
+
 </p>
 
 ### 👨‍💻 About Me
